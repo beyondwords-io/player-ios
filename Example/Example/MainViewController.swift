@@ -16,6 +16,7 @@ class MainViewController: UIViewController {
     private weak var sourceIdInput: UITextView!
     private weak var playlistIdInput: UITextView!
     private weak var playerStyleInput: UITextView!
+    private weak var embedModeInput: UITextView!
     private weak var playerUIInput: UITextView!
     private weak var playerViewContainer: UIStackView!
     
@@ -52,6 +53,7 @@ class MainViewController: UIViewController {
         self.sourceIdInput = createTextInputField(name: "sourceId", placeholder: "Source id:", parent: contentView)
         self.playlistIdInput = createTextInputField(name: "playlistId", placeholder: "Playlist id:", parent: contentView)
         self.playerStyleInput = createSelectInputField(name: "playerStyle", placeholder: "Player style:", action: #selector(selectPlayerStyle), parent: contentView)
+        self.embedModeInput = createSelectInputField(name: "embedMode", placeholder: "Embed mode:", action: #selector(selectEmbedMode), parent: contentView)
         self.playerUIInput = createSelectInputField(name: "playerUI", placeholder: "Player UI:", action: #selector(selectPlayerUI), parent: contentView)
         
         let button = UIButton(type: .system)
@@ -141,6 +143,27 @@ class MainViewController: UIViewController {
         alert.addAction(UIAlertAction(title: "Video", style: .default , handler: { (UIAlertAction) in
             self.playerStyleInput.text = "video"
         }))
+        alert.addAction(UIAlertAction(title: "Default", style: .default , handler: { (UIAlertAction) in
+            self.playerStyleInput.text = "default"
+        }))
+        alert.addAction(UIAlertAction(title: "Cancel", style: .cancel, handler: nil))
+        self.present(alert, animated: true)
+    }
+    
+    @objc func selectEmbedMode() {
+        let alert = UIAlertController(title: "Embed mode", message: nil, preferredStyle: .actionSheet)
+        alert.addAction(UIAlertAction(title: "Not set", style: .default , handler: { (UIAlertAction) in
+            self.embedModeInput.text = ""
+        }))
+        alert.addAction(UIAlertAction(title: "Audio", style: .default , handler: { (UIAlertAction) in
+            self.embedModeInput.text = "audio"
+        }))
+        alert.addAction(UIAlertAction(title: "Audio + agent", style: .default , handler: { (UIAlertAction) in
+            self.embedModeInput.text = "audio-agent"
+        }))
+        alert.addAction(UIAlertAction(title: "Agent", style: .default , handler: { (UIAlertAction) in
+            self.embedModeInput.text = "agent"
+        }))
         alert.addAction(UIAlertAction(title: "Cancel", style: .cancel, handler: nil))
         self.present(alert, animated: true)
     }
@@ -170,6 +193,7 @@ class MainViewController: UIViewController {
         UserDefaults.standard.setValue(sourceIdInput.text, forKey: "sourceId")
         UserDefaults.standard.setValue(playlistIdInput.text, forKey: "playlistId")
         UserDefaults.standard.setValue(playerStyleInput.text, forKey: "playerStyle")
+        UserDefaults.standard.setValue(embedModeInput.text, forKey: "embedMode")
         UserDefaults.standard.setValue(playerUIInput.text, forKey: "playerUI")
 
         let playerSettings = PlayerSettings(
@@ -177,7 +201,8 @@ class MainViewController: UIViewController {
             contentId: !contentIdInput.text.isEmpty ? contentIdInput.text : nil,
             playlistId: !playlistIdInput.text.isEmpty ? Int(playlistIdInput.text) : nil,
             sourceId: !sourceIdInput.text.isEmpty ? sourceIdInput.text : nil,
-            playerStyle: !playerStyleInput.text.isEmpty ? playerStyleInput.text : nil
+            playerStyle: !playerStyleInput.text.isEmpty ? playerStyleInput.text : nil,
+            embedMode: !embedModeInput.text.isEmpty ? embedModeInput.text : nil
         )
         
         let playerView: UIView
