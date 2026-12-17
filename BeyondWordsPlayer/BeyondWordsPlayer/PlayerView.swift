@@ -299,6 +299,26 @@ extension PlayerView {
         setProp("player.playerLanguage", value: playerLanguage)
     }
     
+    public func setAccessCtaText(_ accessCtaText: String) {
+        setProp("player.accessCtaText", value: accessCtaText)
+    }
+    
+    public func setAccessCtaUrl(_ accessCtaUrl: String) {
+        setProp("player.accessCtaUrl", value: accessCtaUrl)
+    }
+    
+    public func setInfoText(_ infoText: String) {
+        setProp("player.infoText", value: infoText)
+    }
+    
+    public func setDisclosureText(_ disclosureText: String) {
+        setProp("player.disclosureText", value: disclosureText)
+    }
+    
+    public func setDisclosureLink(_ disclosureLink: String) {
+        setProp("player.disclosureLink", value: disclosureLink)
+    }
+    
     public func setSkipButtonStyle(_ skipButtonStyle: String) {
         setProp("player.skipButtonStyle", value: skipButtonStyle)
     }
