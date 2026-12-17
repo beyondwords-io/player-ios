@@ -463,6 +463,34 @@ extension PlayerView {
         setProp("player.iconColor", value: iconColor)
     }
     
+    public func setTheme(_ theme: String) {
+        setProp("player.theme", value: theme)
+    }
+    
+    public func setRadius(_ radius: Float) {
+        setProp("player.radius", value: radius)
+    }
+    
+    public func setAccentColor(_ accentColor: String) {
+        setProp("player.accentColor", value: accentColor)
+    }
+    
+    public func setAccentTextColor(_ accentTextColor: String) {
+        setProp("player.accentTextColor", value: accentTextColor)
+    }
+    
+    public func setLightTheme(_ lightTheme: PlayerSettings.Theme) {
+        setProp("player.lightTheme", value: lightTheme)
+    }
+    
+    public func setDarkTheme(_ darkTheme: PlayerSettings.Theme) {
+        setProp("player.darkTheme", value: darkTheme)
+    }
+    
+    public func setVideoTheme(_ videoTheme: PlayerSettings.VideoTheme) {
+        setProp("player.videoTheme", value: videoTheme)
+    }
+    
     public func setLogoIconEnabled(_ logoIconEnabled: Bool) {
         setProp("player.logoIconEnabled", value: logoIconEnabled)
     }

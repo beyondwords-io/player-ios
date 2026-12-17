@@ -72,6 +72,13 @@ public struct PlayerSettings: Codable {
     public var textColor: String? = nil
     public var backgroundColor: String? = nil
     public var iconColor: String? = nil
+    public var theme: String? = nil
+    public var radius: Float? = nil
+    public var accentColor: String? = nil
+    public var accentTextColor: String? = nil
+    public var lightTheme: Theme? = nil
+    public var darkTheme: Theme? = nil
+    public var videoTheme: VideoTheme? = nil
     public var logoIconEnabled: Bool? = nil
     public var currentSegment: Segment? = nil
     public var widgetPosition: String? = nil
@@ -99,6 +106,48 @@ public struct PlayerSettings: Codable {
         }
     }
 
+    public struct Theme: Codable {
+        public var backgroundColor: String? = nil
+        public var textColor: String? = nil
+        public var secondaryTextColor: String? = nil
+        public var iconColor: String? = nil
+        public var subtleColor: String? = nil
+        public var linkColor: String? = nil
+        public var highlightColor: String? = nil
+        public var wordHighlightColor: String? = nil
+        public var agentColor: String? = nil
+        public var accentColor: String? = nil
+        public var accentTextColor: String? = nil
+        
+        public init(backgroundColor: String? = nil, textColor: String? = nil, secondaryTextColor: String? = nil, iconColor: String? = nil, subtleColor: String? = nil, linkColor: String? = nil, highlightColor: String? = nil, wordHighlightColor: String? = nil, agentColor: String? = nil, accentColor: String? = nil, accentTextColor: String? = nil) {
+            self.backgroundColor = backgroundColor
+            self.textColor = textColor
+            self.secondaryTextColor = secondaryTextColor
+            self.iconColor = iconColor
+            self.subtleColor = subtleColor
+            self.linkColor = linkColor
+            self.highlightColor = highlightColor
+            self.wordHighlightColor = wordHighlightColor
+            self.agentColor = agentColor
+            self.accentColor = accentColor
+            self.accentTextColor = accentTextColor
+        }
+    }
+    
+    public struct VideoTheme: Codable {
+        public var backgroundColor: String? = nil
+        public var textColor: String? = nil
+        public var iconColor: String? = nil
+        public var subtleColor: String? = nil
+        
+        public init(backgroundColor: String? = nil, textColor: String? = nil, iconColor: String? = nil, subtleColor: String? = nil) {
+            self.backgroundColor = backgroundColor
+            self.textColor = textColor
+            self.iconColor = iconColor
+            self.subtleColor = subtleColor
+        }
+    }
+    
     public struct VideoSize: Codable {
         public var name: String? = nil
         public var description: String? = nil
@@ -233,7 +282,7 @@ public struct PlayerSettings: Codable {
         }
     }
     
-    public init(playerApiUrl: String? = nil, projectId: Int? = nil, contentId: String? = nil, playlistId: Int? = nil, sourceId: String? = nil, sourceUrl: String? = nil, accessTier: String? = nil, segmentLimit: Int? = nil, authProvider: String? = nil, authToken: String? = nil, playlist: [Identifier]? = nil, summary: Bool? = nil, loadContentAs: [String]? = nil, contentVariant: String? = nil, videoSizes: [String]? = nil, continuousPlaybackMode: String? = nil, showUserInterface: Bool? = nil, playerStyle: String? = nil, video: Bool? = nil, embedMode: String? = nil, variants: [String]? = nil, playerTitle: String? = nil, titleEnabled: Bool? = nil, callToAction: String? = nil, playerLanguage: String? = nil, accessCtaText: String? = nil, accessCtaUrl: String? = nil, infoText: String? = nil, disclosureText: String? = nil, disclosureLink: String? = nil, agentId: String? = nil, agentName: String? = nil, agentAvatar: String? = nil, agentColor: String? = nil, agentPlaceholder: String? = nil, agentCtaText: String? = nil, agentCtaUrl: String? = nil, agentQuestionsLimit: Int? = nil, agentVoice: Bool? = nil, agentVoiceSecondsLimit: Int? = nil, shortcuts: [String]? = nil, showAgentWithoutContent: Bool? = nil, skipButtonStyle: String? = nil, playlistStyle: String? = nil, playlistToggle: String? = nil, mediaSession: String? = nil, content: [Content]? = nil, contentIndex: Int? = nil, introsOutros: [IntroOutro]? = nil, introsOutrosIndex: Int? = nil, outroPlaybackMode: String? = nil, pauseBetweenMedia: Int? = nil, adverts: [Advert]? = nil, advertIndex: Int? = nil, minDurationForMidroll: Float? = nil, minTimeUntilEndForMidroll: Float? = nil, persistentAdImage: Bool? = nil, persistentIndex: Int? = nil, duration: Float? = nil, currentTime: Float? = nil, playbackState: String? = nil, playbackRate: Float? = nil, playbackRates: [Float]? = nil, textColor: String? = nil, backgroundColor: String? = nil, iconColor: String? = nil, logoIconEnabled: Bool? = nil, currentSegment: Segment? = nil, widgetPosition: String? = nil, widgetStyle: String? = nil, loadedMedia: Media? = nil, advertConsent: String? = nil, analyticsConsent: String? = nil, analyticsCustomUrl: String? = nil, analyticsTag: String? = nil, mediaCustomUrl: String? = nil, bundleIdentifier: String? = nil, vendorIdentifier: String? = nil) {
+    public init(playerApiUrl: String? = nil, projectId: Int? = nil, contentId: String? = nil, playlistId: Int? = nil, sourceId: String? = nil, sourceUrl: String? = nil, accessTier: String? = nil, segmentLimit: Int? = nil, authProvider: String? = nil, authToken: String? = nil, playlist: [Identifier]? = nil, summary: Bool? = nil, loadContentAs: [String]? = nil, contentVariant: String? = nil, videoSizes: [String]? = nil, continuousPlaybackMode: String? = nil, showUserInterface: Bool? = nil, playerStyle: String? = nil, video: Bool? = nil, embedMode: String? = nil, variants: [String]? = nil, playerTitle: String? = nil, titleEnabled: Bool? = nil, callToAction: String? = nil, playerLanguage: String? = nil, accessCtaText: String? = nil, accessCtaUrl: String? = nil, infoText: String? = nil, disclosureText: String? = nil, disclosureLink: String? = nil, agentId: String? = nil, agentName: String? = nil, agentAvatar: String? = nil, agentColor: String? = nil, agentPlaceholder: String? = nil, agentCtaText: String? = nil, agentCtaUrl: String? = nil, agentQuestionsLimit: Int? = nil, agentVoice: Bool? = nil, agentVoiceSecondsLimit: Int? = nil, shortcuts: [String]? = nil, showAgentWithoutContent: Bool? = nil, skipButtonStyle: String? = nil, playlistStyle: String? = nil, playlistToggle: String? = nil, mediaSession: String? = nil, content: [Content]? = nil, contentIndex: Int? = nil, introsOutros: [IntroOutro]? = nil, introsOutrosIndex: Int? = nil, outroPlaybackMode: String? = nil, pauseBetweenMedia: Int? = nil, adverts: [Advert]? = nil, advertIndex: Int? = nil, minDurationForMidroll: Float? = nil, minTimeUntilEndForMidroll: Float? = nil, persistentAdImage: Bool? = nil, persistentIndex: Int? = nil, duration: Float? = nil, currentTime: Float? = nil, playbackState: String? = nil, playbackRate: Float? = nil, playbackRates: [Float]? = nil, textColor: String? = nil, backgroundColor: String? = nil, iconColor: String? = nil, theme: String? = nil, radius: Float? = nil, accentColor: String? = nil, accentTextColor: String? = nil, lightTheme: Theme? = nil, darkTheme: Theme? = nil, videoTheme: VideoTheme? = nil, logoIconEnabled: Bool? = nil, currentSegment: Segment? = nil, widgetPosition: String? = nil, widgetStyle: String? = nil, loadedMedia: Media? = nil, advertConsent: String? = nil, analyticsConsent: String? = nil, analyticsCustomUrl: String? = nil, analyticsTag: String? = nil, mediaCustomUrl: String? = nil, bundleIdentifier: String? = nil, vendorIdentifier: String? = nil) {
         self.playerApiUrl = playerApiUrl
         self.projectId = projectId
         self.contentId = contentId
@@ -300,6 +349,13 @@ public struct PlayerSettings: Codable {
         self.textColor = textColor
         self.backgroundColor = backgroundColor
         self.iconColor = iconColor
+        self.theme = theme
+        self.radius = radius
+        self.accentColor = accentColor
+        self.accentTextColor = accentTextColor
+        self.lightTheme = lightTheme
+        self.darkTheme = darkTheme
+        self.videoTheme = videoTheme
         self.logoIconEnabled = logoIconEnabled
         self.currentSegment = currentSegment
         self.widgetPosition = widgetPosition
