@@ -271,6 +271,10 @@ extension PlayerView {
         setProp("player.callToAction", value: callToAction)
     }
     
+    public func setPlayerLanguage(_ playerLanguage: String) {
+        setProp("player.playerLanguage", value: playerLanguage)
+    }
+    
     public func setSkipButtonStyle(_ skipButtonStyle: String) {
         setProp("player.skipButtonStyle", value: skipButtonStyle)
     }
