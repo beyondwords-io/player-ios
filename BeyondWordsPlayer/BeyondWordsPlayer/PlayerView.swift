@@ -271,6 +271,18 @@ extension PlayerView {
         callFunction("setPlayerStyle", args: [playerStyle])
     }
     
+    public func setVideo(_ video: Bool) {
+        setProp("player.video", value: video)
+    }
+    
+    public func setEmbedMode(_ embedMode: String) {
+        setProp("player.embedMode", value: embedMode)
+    }
+    
+    public func setVariants(_ variants: [String]) {
+        setProp("player.variants", value: variants)
+    }
+    
     public func setPlayerTitle(_ playerTitle: String) {
         setProp("player.playerTitle", value: playerTitle)
     }
