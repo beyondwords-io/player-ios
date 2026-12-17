@@ -267,6 +267,10 @@ extension PlayerView {
         setProp("player.playerTitle", value: playerTitle)
     }
     
+    public func setTitleEnabled(_ titleEnabled: Bool) {
+        setProp("player.titleEnabled", value: titleEnabled)
+    }
+    
     public func setCallToAction(_ callToAction: String) {
         setProp("player.callToAction", value: callToAction)
     }
