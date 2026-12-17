@@ -242,6 +242,14 @@ extension PlayerView {
     public func setSegmentLimit(_ segmentLimit: Int) {
         setProp("player.segmentLimit", value: segmentLimit)
     }
+    
+    public func setAuthProvider(_ authProvider: String) {
+        setProp("player.authProvider", value: authProvider)
+    }
+    
+    public func setAuthToken(_ authToken: String) {
+        setProp("player.authToken", value: authToken)
+    }
 
     public func setPlaylist(_ playlist: [PlayerSettings.Identifier]) {
         setProp("player.playlist", value: playlist)
