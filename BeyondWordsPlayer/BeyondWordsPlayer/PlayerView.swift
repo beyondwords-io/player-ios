@@ -319,6 +319,10 @@ extension PlayerView {
         setProp("player.outroPlaybackMode", value: outroPlaybackMode)
     }
     
+    public func setPauseBetweenMedia(_ pauseBetweenMedia: Int) {
+        setProp("player.pauseBetweenMedia", value: pauseBetweenMedia)
+    }
+    
     public func setAdverts(_ adverts: [PlayerSettings.Advert]) {
         setProp("player.adverts", value: adverts)
     }
