@@ -36,6 +36,18 @@ public struct PlayerSettings: Codable {
     public var infoText: String? = nil
     public var disclosureText: String? = nil
     public var disclosureLink: String? = nil
+    public var agentId: String? = nil
+    public var agentName: String? = nil
+    public var agentAvatar: String? = nil
+    public var agentColor: String? = nil
+    public var agentPlaceholder: String? = nil
+    public var agentCtaText: String? = nil
+    public var agentCtaUrl: String? = nil
+    public var agentQuestionsLimit: Int? = nil
+    public var agentVoice: Bool? = nil
+    public var agentVoiceSecondsLimit: Int? = nil
+    public var shortcuts: [String]? = nil
+    public var showAgentWithoutContent: Bool? = nil
     public var skipButtonStyle: String? = nil
     public var playlistStyle: String? = nil
     public var playlistToggle: String? = nil
@@ -221,7 +233,7 @@ public struct PlayerSettings: Codable {
         }
     }
     
-    public init(playerApiUrl: String? = nil, projectId: Int? = nil, contentId: String? = nil, playlistId: Int? = nil, sourceId: String? = nil, sourceUrl: String? = nil, accessTier: String? = nil, segmentLimit: Int? = nil, authProvider: String? = nil, authToken: String? = nil, playlist: [Identifier]? = nil, summary: Bool? = nil, loadContentAs: [String]? = nil, contentVariant: String? = nil, videoSizes: [String]? = nil, continuousPlaybackMode: String? = nil, showUserInterface: Bool? = nil, playerStyle: String? = nil, video: Bool? = nil, embedMode: String? = nil, variants: [String]? = nil, playerTitle: String? = nil, titleEnabled: Bool? = nil, callToAction: String? = nil, playerLanguage: String? = nil, accessCtaText: String? = nil, accessCtaUrl: String? = nil, infoText: String? = nil, disclosureText: String? = nil, disclosureLink: String? = nil, skipButtonStyle: String? = nil, playlistStyle: String? = nil, playlistToggle: String? = nil, mediaSession: String? = nil, content: [Content]? = nil, contentIndex: Int? = nil, introsOutros: [IntroOutro]? = nil, introsOutrosIndex: Int? = nil, outroPlaybackMode: String? = nil, pauseBetweenMedia: Int? = nil, adverts: [Advert]? = nil, advertIndex: Int? = nil, minDurationForMidroll: Float? = nil, minTimeUntilEndForMidroll: Float? = nil, persistentAdImage: Bool? = nil, persistentIndex: Int? = nil, duration: Float? = nil, currentTime: Float? = nil, playbackState: String? = nil, playbackRate: Float? = nil, playbackRates: [Float]? = nil, textColor: String? = nil, backgroundColor: String? = nil, iconColor: String? = nil, logoIconEnabled: Bool? = nil, currentSegment: Segment? = nil, widgetPosition: String? = nil, widgetStyle: String? = nil, loadedMedia: Media? = nil, advertConsent: String? = nil, analyticsConsent: String? = nil, analyticsCustomUrl: String? = nil, analyticsTag: String? = nil, mediaCustomUrl: String? = nil, bundleIdentifier: String? = nil, vendorIdentifier: String? = nil) {
+    public init(playerApiUrl: String? = nil, projectId: Int? = nil, contentId: String? = nil, playlistId: Int? = nil, sourceId: String? = nil, sourceUrl: String? = nil, accessTier: String? = nil, segmentLimit: Int? = nil, authProvider: String? = nil, authToken: String? = nil, playlist: [Identifier]? = nil, summary: Bool? = nil, loadContentAs: [String]? = nil, contentVariant: String? = nil, videoSizes: [String]? = nil, continuousPlaybackMode: String? = nil, showUserInterface: Bool? = nil, playerStyle: String? = nil, video: Bool? = nil, embedMode: String? = nil, variants: [String]? = nil, playerTitle: String? = nil, titleEnabled: Bool? = nil, callToAction: String? = nil, playerLanguage: String? = nil, accessCtaText: String? = nil, accessCtaUrl: String? = nil, infoText: String? = nil, disclosureText: String? = nil, disclosureLink: String? = nil, agentId: String? = nil, agentName: String? = nil, agentAvatar: String? = nil, agentColor: String? = nil, agentPlaceholder: String? = nil, agentCtaText: String? = nil, agentCtaUrl: String? = nil, agentQuestionsLimit: Int? = nil, agentVoice: Bool? = nil, agentVoiceSecondsLimit: Int? = nil, shortcuts: [String]? = nil, showAgentWithoutContent: Bool? = nil, skipButtonStyle: String? = nil, playlistStyle: String? = nil, playlistToggle: String? = nil, mediaSession: String? = nil, content: [Content]? = nil, contentIndex: Int? = nil, introsOutros: [IntroOutro]? = nil, introsOutrosIndex: Int? = nil, outroPlaybackMode: String? = nil, pauseBetweenMedia: Int? = nil, adverts: [Advert]? = nil, advertIndex: Int? = nil, minDurationForMidroll: Float? = nil, minTimeUntilEndForMidroll: Float? = nil, persistentAdImage: Bool? = nil, persistentIndex: Int? = nil, duration: Float? = nil, currentTime: Float? = nil, playbackState: String? = nil, playbackRate: Float? = nil, playbackRates: [Float]? = nil, textColor: String? = nil, backgroundColor: String? = nil, iconColor: String? = nil, logoIconEnabled: Bool? = nil, currentSegment: Segment? = nil, widgetPosition: String? = nil, widgetStyle: String? = nil, loadedMedia: Media? = nil, advertConsent: String? = nil, analyticsConsent: String? = nil, analyticsCustomUrl: String? = nil, analyticsTag: String? = nil, mediaCustomUrl: String? = nil, bundleIdentifier: String? = nil, vendorIdentifier: String? = nil) {
         self.playerApiUrl = playerApiUrl
         self.projectId = projectId
         self.contentId = contentId
@@ -252,6 +264,18 @@ public struct PlayerSettings: Codable {
         self.infoText = infoText
         self.disclosureText = disclosureText
         self.disclosureLink = disclosureLink
+        self.agentId = agentId
+        self.agentName = agentName
+        self.agentAvatar = agentAvatar
+        self.agentColor = agentColor
+        self.agentPlaceholder = agentPlaceholder
+        self.agentCtaText = agentCtaText
+        self.agentCtaUrl = agentCtaUrl
+        self.agentQuestionsLimit = agentQuestionsLimit
+        self.agentVoice = agentVoice
+        self.agentVoiceSecondsLimit = agentVoiceSecondsLimit
+        self.shortcuts = shortcuts
+        self.showAgentWithoutContent = showAgentWithoutContent
         self.skipButtonStyle = skipButtonStyle
         self.playlistStyle = playlistStyle
         self.playlistToggle = playlistToggle

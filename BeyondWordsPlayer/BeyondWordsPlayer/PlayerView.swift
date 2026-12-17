@@ -319,6 +319,54 @@ extension PlayerView {
         setProp("player.disclosureLink", value: disclosureLink)
     }
     
+    public func setAgentId(_ agentId: String) {
+        setProp("player.agentId", value: agentId)
+    }
+    
+    public func setAgentName(_ agentName: String) {
+        setProp("player.agentName", value: agentName)
+    }
+    
+    public func setAgentAvatar(_ agentAvatar: String) {
+        setProp("player.agentAvatar", value: agentAvatar)
+    }
+    
+    public func setAgentColor(_ agentColor: String) {
+        setProp("player.agentColor", value: agentColor)
+    }
+    
+    public func setAgentPlaceholder(_ agentPlaceholder: String) {
+        setProp("player.agentPlaceholder", value: agentPlaceholder)
+    }
+    
+    public func setAgentCtaText(_ agentCtaText: String) {
+        setProp("player.agentCtaText", value: agentCtaText)
+    }
+    
+    public func setAgentCtaUrl(_ agentCtaUrl: String) {
+        setProp("player.agentCtaUrl", value: agentCtaUrl)
+    }
+    
+    public func setAgentQuestionsLimit(_ agentQuestionsLimit: Int) {
+        setProp("player.agentQuestionsLimit", value: agentQuestionsLimit)
+    }
+    
+    public func setAgentVoice(_ agentVoice: Bool) {
+        setProp("player.agentVoice", value: agentVoice)
+    }
+    
+    public func setAgentVoiceSecondsLimit(_ agentVoiceSecondsLimit: Int) {
+        setProp("player.agentVoiceSecondsLimit", value: agentVoiceSecondsLimit)
+    }
+    
+    public func setShortcuts(_ shortcuts: [String]) {
+        setProp("player.shortcuts", value: shortcuts)
+    }
+    
+    public func setShowAgentWithoutContent(_ showAgentWithoutContent: Bool) {
+        setProp("player.showAgentWithoutContent", value: showAgentWithoutContent)
+    }
+    
     public func setSkipButtonStyle(_ skipButtonStyle: String) {
         setProp("player.skipButtonStyle", value: skipButtonStyle)
     }
