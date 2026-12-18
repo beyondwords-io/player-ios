@@ -242,6 +242,14 @@ extension PlayerView {
     public func setSegmentLimit(_ segmentLimit: Int) {
         setProp("player.segmentLimit", value: segmentLimit)
     }
+    
+    public func setAuthProvider(_ authProvider: String) {
+        setProp("player.authProvider", value: authProvider)
+    }
+    
+    public func setAuthToken(_ authToken: String) {
+        setProp("player.authToken", value: authToken)
+    }
 
     public func setPlaylist(_ playlist: [PlayerSettings.Identifier]) {
         setProp("player.playlist", value: playlist)
@@ -263,12 +271,100 @@ extension PlayerView {
         callFunction("setPlayerStyle", args: [playerStyle])
     }
     
+    public func setVideo(_ video: Bool) {
+        setProp("player.video", value: video)
+    }
+    
+    public func setEmbedMode(_ embedMode: String) {
+        setProp("player.embedMode", value: embedMode)
+    }
+    
+    public func setVariants(_ variants: [String]) {
+        setProp("player.variants", value: variants)
+    }
+    
     public func setPlayerTitle(_ playerTitle: String) {
         setProp("player.playerTitle", value: playerTitle)
     }
     
+    public func setTitleEnabled(_ titleEnabled: Bool) {
+        setProp("player.titleEnabled", value: titleEnabled)
+    }
+    
     public func setCallToAction(_ callToAction: String) {
         setProp("player.callToAction", value: callToAction)
+    }
+    
+    public func setPlayerLanguage(_ playerLanguage: String) {
+        setProp("player.playerLanguage", value: playerLanguage)
+    }
+    
+    public func setAccessCtaText(_ accessCtaText: String) {
+        setProp("player.accessCtaText", value: accessCtaText)
+    }
+    
+    public func setAccessCtaUrl(_ accessCtaUrl: String) {
+        setProp("player.accessCtaUrl", value: accessCtaUrl)
+    }
+    
+    public func setInfoText(_ infoText: String) {
+        setProp("player.infoText", value: infoText)
+    }
+    
+    public func setDisclosureText(_ disclosureText: String) {
+        setProp("player.disclosureText", value: disclosureText)
+    }
+    
+    public func setDisclosureLink(_ disclosureLink: String) {
+        setProp("player.disclosureLink", value: disclosureLink)
+    }
+    
+    public func setAgentId(_ agentId: String) {
+        setProp("player.agentId", value: agentId)
+    }
+    
+    public func setAgentName(_ agentName: String) {
+        setProp("player.agentName", value: agentName)
+    }
+    
+    public func setAgentAvatar(_ agentAvatar: String) {
+        setProp("player.agentAvatar", value: agentAvatar)
+    }
+    
+    public func setAgentColor(_ agentColor: String) {
+        setProp("player.agentColor", value: agentColor)
+    }
+    
+    public func setAgentPlaceholder(_ agentPlaceholder: String) {
+        setProp("player.agentPlaceholder", value: agentPlaceholder)
+    }
+    
+    public func setAgentCtaText(_ agentCtaText: String) {
+        setProp("player.agentCtaText", value: agentCtaText)
+    }
+    
+    public func setAgentCtaUrl(_ agentCtaUrl: String) {
+        setProp("player.agentCtaUrl", value: agentCtaUrl)
+    }
+    
+    public func setAgentQuestionsLimit(_ agentQuestionsLimit: Int) {
+        setProp("player.agentQuestionsLimit", value: agentQuestionsLimit)
+    }
+    
+    public func setAgentVoice(_ agentVoice: Bool) {
+        setProp("player.agentVoice", value: agentVoice)
+    }
+    
+    public func setAgentVoiceSecondsLimit(_ agentVoiceSecondsLimit: Int) {
+        setProp("player.agentVoiceSecondsLimit", value: agentVoiceSecondsLimit)
+    }
+    
+    public func setShortcuts(_ shortcuts: [String]) {
+        setProp("player.shortcuts", value: shortcuts)
+    }
+    
+    public func setShowAgentWithoutContent(_ showAgentWithoutContent: Bool) {
+        setProp("player.showAgentWithoutContent", value: showAgentWithoutContent)
     }
     
     public func setSkipButtonStyle(_ skipButtonStyle: String) {
@@ -309,6 +405,10 @@ extension PlayerView {
     
     public func setOutroPlaybackMode(_ outroPlaybackMode: String) {
         setProp("player.outroPlaybackMode", value: outroPlaybackMode)
+    }
+    
+    public func setPauseBetweenMedia(_ pauseBetweenMedia: Int) {
+        setProp("player.pauseBetweenMedia", value: pauseBetweenMedia)
     }
     
     public func setAdverts(_ adverts: [PlayerSettings.Advert]) {
@@ -361,6 +461,34 @@ extension PlayerView {
     
     public func setIconColor(_ iconColor: String) {
         setProp("player.iconColor", value: iconColor)
+    }
+    
+    public func setTheme(_ theme: String) {
+        setProp("player.theme", value: theme)
+    }
+    
+    public func setRadius(_ radius: Float) {
+        setProp("player.radius", value: radius)
+    }
+    
+    public func setAccentColor(_ accentColor: String) {
+        setProp("player.accentColor", value: accentColor)
+    }
+    
+    public func setAccentTextColor(_ accentTextColor: String) {
+        setProp("player.accentTextColor", value: accentTextColor)
+    }
+    
+    public func setLightTheme(_ lightTheme: PlayerSettings.Theme) {
+        setProp("player.lightTheme", value: lightTheme)
+    }
+    
+    public func setDarkTheme(_ darkTheme: PlayerSettings.Theme) {
+        setProp("player.darkTheme", value: darkTheme)
+    }
+    
+    public func setVideoTheme(_ videoTheme: PlayerSettings.VideoTheme) {
+        setProp("player.videoTheme", value: videoTheme)
     }
     
     public func setLogoIconEnabled(_ logoIconEnabled: Bool) {
